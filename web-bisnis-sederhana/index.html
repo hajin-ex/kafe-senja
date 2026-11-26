@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kopi Senja, kedai kopi lokal di Jakarta dengan biji kopi nusantara pilihan.">
+    <title>Kopi Senja - Kedai Kopi Lokal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Kumpulan ikon SVG yang dipakai ulang di seluruh halaman -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <symbol id="ikon-cangkir" viewBox="0 0 64 64">
+                <path d="M10 22H48V36C48 46 40 54 29 54S10 46 10 36Z" fill="currentColor"/>
+                <path d="M48 28h3a7 7 0 0 1 0 14h-3" fill="none" stroke="currentColor" stroke-width="4"/>
+                <rect x="4" y="54" width="50" height="4" rx="2" fill="currentColor"/>
+                <path d="M22 4c-4 4 4 7 0 12M34 4c-4 4 4 7 0 12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            </symbol>
+            <symbol id="ikon-biji" viewBox="0 0 64 64">
+                <g transform="rotate(-20 32 32)">
+                    <ellipse cx="32" cy="32" rx="18" ry="24" fill="currentColor"/>
+                    <path d="M32 10Q22 32 32 54" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+                </g>
+            </symbol>
+            <symbol id="ikon-daun" viewBox="0 0 64 64">
+                <path d="M32 4C12 16 10 40 16 58C34 50 48 36 48 16C48 10 40 4 32 4Z" fill="currentColor"/>
+                <path d="M18 56L40 20" stroke="#fff" stroke-opacity=".5" stroke-width="2.5" stroke-linecap="round"/>
+            </symbol>
+            <symbol id="ikon-roti" viewBox="0 0 64 64">
+                <path d="M6 44C6 30 17 20 32 20S58 30 58 44C58 48 55 50 51 50H13C9 50 6 48 6 44Z" fill="currentColor"/>
+                <path d="M20 32l6 10M32 28l4 14M44 32l-5 10" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2.5" stroke-linecap="round"/>
+            </symbol>
+        </defs>
+    </svg>
+
+    <!-- NAVIGASI -->
+    <header class="navbar" id="navbar">
+        <a href="#beranda" class="logo">
+            <svg class="ikon ikon-logo"><use href="#ikon-biji"/></svg>
+            <span>Kopi Senja</span>
+        </a>
+
+        <button class="hamburger" id="tombol-menu" aria-label="Buka menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav-links" id="nav-links">
+            <a href="#beranda">Beranda</a>
+            <a href="#promo">Promo</a>
+            <a href="#produk">Menu</a>
+            <a href="#galeri">Galeri</a>
+            <a href="#kontak">Kontak</a>
+            <span class="status" id="status-buka">Memuat...</span>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="beranda">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+
+        <div class="hero-teks reveal">
+            <p class="label">Kedai Kopi Lokal &bull; Sejak 2019</p>
+            <h1>Kopi Hangat untuk <em>Hari yang Penuh Makna</em></h1>
+            <p class="hero-deskripsi">Biji kopi pilihan nusantara yang disangrai segar setiap minggu untuk menemani aktivitas kerjamu.</p>
+
+            <div class="hero-tombol">
+                <button id="tombol-promo" class="tombol-utama">Lihat Promo Hari Ini</button>
+                <a class="tombol-ghost" href="https://wa.me/6281234567890?text=Halo%20Kopi%20Senja" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+            </div>
+
+            <p id="info-promo" class="pesan-promo info-promo" aria-live="polite"></p>
+
+            <ul class="statistik">
+                <li><strong>5+</strong><span>Pilihan menu</span></li>
+                <li><strong>100%</strong><span>Biji nusantara</span></li>
+                <li><strong>07–21</strong><span>Jam buka</span></li>
+            </ul>
+        </div>
+
+        <div class="hero-visual reveal">
+            <div class="uap" aria-hidden="true">
+                <span></span><span></span><span></span>
+            </div>
+            <svg class="ikon ikon-hero"><use href="#ikon-cangkir"/></svg>
+            <div class="lencana-melayang lencana-1">
+                <svg class="ikon"><use href="#ikon-biji"/></svg>
+                <span>Disangrai mingguan</span>
+            </div>
+            <div class="lencana-melayang lencana-2">
+                <svg class="ikon"><use href="#ikon-daun"/></svg>
+                <span>Gula aren asli</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROMO -->
+    <section id="promo" class="bagian bagian-promo">
+        <div class="judul-bagian reveal">
+            <p class="label">Penawaran Spesial</p>
+            <h2>Promo yang Selalu Kami Sediakan</h2>
+        </div>
+
+        <div class="grid-promo">
+            <article class="kartu-promo tema-karamel reveal">
+                <span class="lencana">Happy Hour</span>
+                <h3>Diskon 15%</h3>
+                <p>Beli 2 gelas Kopi Susu Gula Aren sebelum jam 11.00 WIB.</p>
+                <small>Berlaku setiap hari</small>
+            </article>
+
+            <article class="kartu-promo tema-hijau reveal">
+                <span class="lencana">Paket Pagi</span>
+                <h3>Rp38.000</h3>
+                <p>Croissant Mentega + Americano Hangat, pas untuk sarapan.</p>
+                <small>Pukul 07.00 – 10.00 WIB</small>
+            </article>
+
+            <article class="kartu-promo tema-gelap reveal">
+                <span class="lencana">Member Senja</span>
+                <h3>Beli 5, Gratis 1</h3>
+                <p>Kumpulkan stempel digital dan tukarkan dengan minuman favoritmu.</p>
+                <small>Tanyakan kartu member di kasir</small>
+            </article>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="produk" class="bagian bagian-produk">
+        <div class="judul-bagian reveal">
+            <p class="label">Pilihan Kami</p>
+            <h2>Menu Andalan</h2>
+        </div>
+
+        <div class="tab-menu reveal" role="tablist" aria-label="Kategori menu">
+            <button class="tab aktif" role="tab" aria-selected="true" data-filter="semua">Semua</button>
+            <button class="tab" role="tab" aria-selected="false" data-filter="kopi">Kopi</button>
+            <button class="tab" role="tab" aria-selected="false" data-filter="non-kopi">Non-Kopi</button>
+            <button class="tab" role="tab" aria-selected="false" data-filter="makanan">Makanan</button>
+        </div>
+
+        <div class="daftar-produk">
+            <article class="kartu-menu reveal" data-kategori="kopi" style="--warna:#8c4a27; --latar:linear-gradient(135deg,#f6e3c8,#e8c39a)">
+                <span class="badge badge-laris">Terlaris</span>
+                <div class="visual">
+                    <img src="gambar/kopisusugulaaren.jpg" alt="Kopi Susu Gula Aren">
+                </div>
+                <div class="isi">
+                    <h3>Kopi Susu Gula Aren</h3>
+                    <p>Perpaduan espresso seimbang, susu segar dingin, dan manisnya gula aren asli.</p>
+                    <div class="bawah">
+                        <span class="harga">Rp22.000</span>
+                        <a class="pesan-btn" href="https://wa.me/6281234567890?text=Halo%20Kopi%20Senja%2C%20saya%20mau%20pesan%20Kopi%20Susu%20Gula%20Aren" target="_blank" rel="noopener">Pesan</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="kartu-menu reveal" data-kategori="kopi" style="--warna:#5a3420; --latar:linear-gradient(135deg,#efe3d4,#d6bfa3)">
+                <div class="visual">
+                    <img src="gambar/americano.jpg" alt="Americano Hangat">
+                </div>
+                <div class="isi">
+                    <h3>Americano Hangat</h3>
+                    <p>Karakter rasa cokelat dan karamel lembut tanpa gula, cocok untuk fokus seharian.</p>
+                    <div class="bawah">
+                        <span class="harga">Rp18.000</span>
+                        <a class="pesan-btn" href="https://wa.me/6281234567890?text=Halo%20Kopi%20Senja%2C%20saya%20mau%20pesan%20Americano%20Hangat" target="_blank" rel="noopener">Pesan</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="kartu-menu reveal" data-kategori="kopi" style="--warna:#3d2b1f; --latar:linear-gradient(135deg,#e7d9c9,#b89a7c)">
+                <span class="badge badge-baru">Baru</span>
+                <div class="visual">
+                    <img src="gambar/tubrukjawa.jpg" alt="Kopi Tubruk Jawa">
+                </div>
+                <div class="isi">
+                    <h3>Kopi Tubruk Jawa</h3>
+                    <p>Kopi nusantara diseduh tradisional dengan ampas yang mengendap, pekat dan jujur.</p>
+                    <div class="bawah">
+                        <span class="harga">Rp15.000</span>
+                        <a class="pesan-btn" href="https://wa.me/6281234567890?text=Halo%20Kopi%20Senja%2C%20saya%20mau%20pesan%20Kopi%20Tubruk%20Jawa" target="_blank" rel="noopener">Pesan</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="kartu-menu reveal" data-kategori="non-kopi" style="--warna:#5f8a4f; --latar:linear-gradient(135deg,#e3efd9,#bcd6a8)">
+                <div class="visual">
+                    <img src="gambar/matchalatte.jpg" alt="Matcha Latte">
+                </div>
+                <div class="isi">
+                    <h3>Matcha Latte</h3>
+                    <p>Teh hijau premium dengan susu oat yang lembut, hijau segar di setiap teguk.</p>
+                    <div class="bawah">
+                        <span class="harga">Rp25.000</span>
+                        <a class="pesan-btn" href="https://wa.me/6281234567890?text=Halo%20Kopi%20Senja%2C%20saya%20mau%20pesan%20Matcha%20Latte" target="_blank" rel="noopener">Pesan</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="kartu-menu reveal" data-kategori="non-kopi" style="--warna:#a4522e; --latar:linear-gradient(135deg,#f7dccb,#e9a983)">
+                <span class="badge badge-promo">Promo</span>
+                <div class="visual">
+                    <img src="gambar/cokelat.jpg" alt="Cokelat Panas Klasik">
+                </div>
+                <div class="isi">
+                    <h3>Cokelat Panas Klasik</h3>
+                    <p>Cokelat pekat dengan susu hangat dan sedikit taburan marshmallow.</p>
+                    <div class="bawah">
+                        <span class="harga">Rp20.000</span>
+                        <a class="pesan-btn" href="https://wa.me/6281234567890?text=Halo%20Kopi%20Senja%2C%20saya%20mau%20pesan%20Cokelat%20Panas%20Klasik" target="_blank" rel="noopener">Pesan</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="kartu-menu reveal" data-kategori="makanan" style="--warna:#c8843a; --latar:linear-gradient(135deg,#fbeccc,#f0c98f)">
+                <div class="visual">
+                    <img src="gambar/mentega.jpg" alt="Croissant Mentega">
+                </div>
+                <div class="isi">
+                    <h3>Croissant Mentega</h3>
+                    <p>Renyah di luar dan lembut di dalam, dipanggang setiap pagi untuk teman ngopi.</p>
+                    <div class="bawah">
+                        <span class="harga">Rp25.000</span>
+                        <a class="pesan-btn" href="https://wa.me/6281234567890?text=Halo%20Kopi%20Senja%2C%20saya%20mau%20pesan%20Croissant%20Mentega" target="_blank" rel="noopener">Pesan</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="kartu-menu reveal" data-kategori="makanan" style="--warna:#8c5a2b; --latar:linear-gradient(135deg,#f3e2c4,#d9b27a)">
+                <span class="badge badge-baru">Baru</span>
+                <div class="visual">
+                    <img src="gambar/robak.jpg" alt="Roti Bakar Cokelat Keju">
+                </div>
+                <div class="isi">
+                    <h3>Roti Bakar Cokelat Keju</h3>
+                    <p>Roti panggang tebal dengan lelehan cokelat dan keju edam yang gurih manis.</p>
+                    <div class="bawah">
+                        <span class="harga">Rp17.000</span>
+                        <a class="pesan-btn" href="https://wa.me/6281234567890?text=Halo%20Kopi%20Senja%2C%20saya%20mau%20pesan%20Roti%20Bakar%20Cokelat%20Keju" target="_blank" rel="noopener">Pesan</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- KEUNGGULAN -->
+    <section class="bagian bagian-keunggulan">
+        <div class="grid-keunggulan">
+            <div class="item-keunggulan reveal">
+                <div class="ikon-bulat"><svg class="ikon"><use href="#ikon-biji"/></svg></div>
+                <h3>Biji Pilihan</h3>
+                <p>Kami bekerja sama dengan petani kopi di daerah nusantara.</p>
+            </div>
+            <div class="item-keunggulan reveal">
+                <div class="ikon-bulat"><svg class="ikon"><use href="#ikon-daun"/></svg></div>
+                <h3>Bahan Alami</h3>
+                <p>Gula aren, susu segar, dan sirup buatan sendiri tanpa pengawet.</p>
+            </div>
+            <div class="item-keunggulan reveal">
+                <div class="ikon-bulat"><svg class="ikon"><use href="#ikon-roti"/></svg></div>
+                <h3>Dibuat Segar</h3>
+                <p>Roti dan croissant dipanggang setiap pagi, jadi selalu hangat.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERI -->
+    <section id="galeri" class="bagian bagian-galeri">
+        <div class="judul-bagian reveal">
+            <p class="label">Suasana Kami</p>
+            <h2>Galeri Senja</h2>
+        </div>
+
+        <div class="grid-galeri">
+            <figure class="foto g1 reveal">
+    <img src="gambar/kopipagi.jpg" alt="Suasana kopi pagi di Kopi Senja">
+    <figcaption>Kopi pagi</figcaption>
+</figure>
+            <figure class="foto g1 reveal">
+    <img src="gambar/senja.jpg" alt="Senja di Jakarta">
+    <figcaption>Senja di Jakarta</figcaption>
+</figure>
+            <figure class="foto g1 reveal">
+    <img src="gambar/panggang.jpg" alt="Dipanggang segar">
+    <figcaption>Roti panggang</figcaption>
+</figure>
+            <figure class="foto g1 reveal">
+    <img src="gambar/matchalatte.jpg" alt="Matcha">
+    <figcaption>Matcha latte</figcaption>
+</figure>
+            <figure class="foto g1 reveal">
+    <img src="gambar/bijisangrai.jpg" alt="Biji sangrai">
+    <figcaption>Biji sangrai</figcaption>
+</figure>
+            <figure class="foto g1 reveal">
+    <img src="gambar/sudut.jpg" alt="Sudut favorit">
+    <figcaption>Sudut favorit</figcaption>
+</figure>
+        </div>
+    </section>
+
+    <!-- TESTIMONI -->
+    <section class="bagian bagian-testimoni">
+        <div class="judul-bagian reveal">
+            <p class="label">Cerita Pelanggan</p>
+            <h2>Kata Mereka</h2>
+        </div>
+
+        <div class="grid-testimoni">
+            <blockquote class="kartu-testimoni reveal">
+                <p>"Tempatnya nyaman untuk kerja dan Kopi Susu Gula Aren-nya jadi favorit saya setiap sore."</p>
+                <footer>Rani, mahasiswa</footer>
+            </blockquote>
+            <blockquote class="kartu-testimoni reveal">
+                <p>"Croissant-nya renyah dan wangi mentega. Paket paginya sangat worth it."</p>
+                <footer>Budi, freelancer</footer>
+            </blockquote>
+            <blockquote class="kartu-testimoni reveal">
+                <p>"Matcha Latte-nya segar dan tidak terlalu manis. Stafnya juga ramah sekali."</p>
+                <footer>Sinta, karyawan swasta</footer>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="kontak" class="footer">
+        <div class="footer-isi">
+            <div>
+                <h3>Kopi Senja</h3>
+                <p>Kedai kopi lokal untuk teman kerja, ngobrol, dan melepas lelah di akhir hari.</p>
+            </div>
+            <div>
+                <h3>Kunjungi Kami</h3>
+                <p>Jl. Melati No. 12, Jakarta</p>
+                <p>Buka 07.00 – 21.00 WIB</p>
+            </div>
+            <div>
+                <h3>Hubungi Kami</h3>
+                <a class="tombol-ghost tombol-kecil" href="https://wa.me/6281234567890?text=Halo%20Kopi%20Senja" target="_blank" rel="noopener">Chat WhatsApp</a>
+            </div>
+        </div>
+        <p class="hak-cipta">&copy; 2026 Kopi Senja. Dibuat dengan secangkir kopi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
